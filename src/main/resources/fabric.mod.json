@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "sakura_lan",
+  "version": "${version}",
+  "name": "Sakura LAN",
+  "description": "Share an integrated Minecraft LAN world with friends through SakuraFrp.",
+  "environment": "client",
+  "mixins": ["sakura_lan.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}
